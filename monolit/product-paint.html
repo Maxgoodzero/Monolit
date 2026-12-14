@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Фарба інтер’єрна 10л — Моноліт</title>
+  <link rel="icon" href="favicon.ico" type="image/x-icon">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Montserrat:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="header">
+    <div class="container header-top">
+      <a href="index.html" class="logo">
+        <img src="images/logo.svg" alt="Моноліт" width="34" height="34">
+        <span>Моноліт</span>
+      </a>
+      <form class="search-form" action="catalog.html">
+        <input type="search" name="q" placeholder="Пошук товарів...">
+        <button type="submit">Знайти</button>
+      </form>
+      <div class="header-actions">
+        <a href="account.html" class="btn-outline">Кабінет</a>
+        <a href="cart.html" class="btn-accent">Кошик (<span id="cart-count">2</span>)</a>
+        <button class="burger" id="burger-btn" aria-label="Меню">☰</button>
+      </div>
+    </div>
+    <nav class="nav" id="main-nav">
+      <div class="container nav-list">
+        <a href="index.html">Головна</a>
+        <a href="catalog.html" class="active">Каталог</a>
+        <a href="index.html#promo">Акції</a>
+        <a href="delivery.html">Доставка і оплата</a>
+        <a href="contacts.html">Контакти</a>
+      </div>
+    </nav>
+  </header>
+  <main class="container">
+    <div class="breadcrumbs"><a href="index.html">Головна</a> / <a href="catalog.html">Каталог</a> / <a href="catalog.html?cat=paint">Фарби та оздоблення</a> / Фарба інтер’єрна 10л</div>
+    <section class="product-detail card">
+      <div class="product-gallery">
+        <div class="product-img large"><img id="main-product-img" src="https://images.pexels.com/photos/2293819/pexels-photo-2293819.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Фарба інтер’єрна 10л"></div>
+        <div class="thumbs">
+          <button type="button" class="thumb active" data-src="https://images.pexels.com/photos/2293819/pexels-photo-2293819.jpeg?auto=compress&cs=tinysrgb&w=600"><img src="https://images.pexels.com/photos/2293819/pexels-photo-2293819.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Фото 1"></button>
+          <button type="button" class="thumb" data-src="https://images.pexels.com/photos/5767932/pexels-photo-5767932.jpeg?auto=compress&cs=tinysrgb&w=600"><img src="https://images.pexels.com/photos/5767932/pexels-photo-5767932.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Фото 2"></button>
+          <button type="button" class="thumb" data-src="https://images.pexels.com/photos/29301863/pexels-photo-29301863.jpeg?auto=compress&cs=tinysrgb&w=1200"><img src="https://images.pexels.com/photos/29301863/pexels-photo-29301863.jpeg?auto=compress&cs=tinysrgb&w=1200" alt="Фото 3"></button>
+        </div>
+      </div>
+      <div class="product-info">
+        <h1>Фарба інтер’єрна 10л</h1>
+        <p class="muted">Код: 30105 • <span class="in-stock">Є в наявності</span></p>
+        <p class="price big">890 грн</p>
+        <div class="buy-row">
+          <div class="qty">
+            <button type="button" id="qty-minus">-</button>
+            <input type="text" id="qty-val" value="1" readonly>
+            <button type="button" id="qty-plus">+</button>
+          </div>
+          <button class="btn-accent add-to-cart" data-name="Фарба інтер’єрна 10л" data-price="890" data-qty="true">У кошик</button>
+        </div>
+        <button class="btn-outline full" onclick="alert('Менеджер зателефонує вам протягом 5 хвилин!')">Швидке замовлення</button>
+      </div>
+    </section>
+    <section class="card section">
+      <div class="tabs">
+        <button class="tab-btn active" data-tab="specs">Характеристики</button>
+        <button class="tab-btn" data-tab="desc">Опис</button>
+        <button class="tab-btn" data-tab="reviews">Відгуки (2)</button>
+      </div>
+      <div class="tab-panel active" id="tab-specs">
+        <table class="specs-table">
+          <tr><td>Об’єм</td><td>10 л</td></tr>
+          <tr><td>Колір</td><td>Білий матовий (під тонування)</td></tr>
+          <tr><td>Витрата</td><td>1 л на 8–10 м² в один шар</td></tr>
+          <tr><td>Стійкість</td><td>Стійка до вологого протирання</td></tr>
+        </table>
+      </div>
+      <div class="tab-panel" id="tab-desc">
+        <p>Акрилова інтер’єрна фарба без різкого запаху з високою покривною здатністю. Швидко сохне (2 години) і підходить для житлових кімнат та офісів.</p>
+      </div>
+      <div class="tab-panel" id="tab-reviews">
+        <p><strong>Марина:</strong> Перекрила старий колір у два шари без розводів.</p>
+        <p><strong>Віктор:</strong> Майже не пахне, фарбували в квартирі без дискомфорту.</p>
+      </div>
+    </section>
+  </main>
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div><strong>Контакти</strong><p>+38 (097) 123-45-67</p><p>info@monolit-bud.ua</p></div>
+      <div><strong>Графік роботи</strong><p>Пн–Пт: 08:00–18:00</p><p>Сб–Нд: 09:00–16:00</p></div>
+      <div><strong>Соцмережі</strong><p>Instagram / Facebook</p><p>© 2026 Моноліт</p></div>
+    </div>
+  </footer>
+  <script src="js/main.js"></script>
+</body>
+</html>

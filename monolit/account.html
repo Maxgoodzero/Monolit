@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Особистий кабінет — Моноліт</title>
+  <link rel="icon" href="favicon.ico" type="image/x-icon">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Montserrat:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="header">
+    <div class="container header-top">
+      <a href="index.html" class="logo">
+        <img src="images/logo.svg" alt="Моноліт" width="34" height="34">
+        <span>Моноліт</span>
+      </a>
+      <form class="search-form" action="catalog.html">
+        <input type="search" name="q" placeholder="Пошук товарів...">
+        <button type="submit">Знайти</button>
+      </form>
+      <div class="header-actions">
+        <a href="account.html" class="btn-outline">Кабінет</a>
+        <a href="cart.html" class="btn-accent">Кошик (<span id="cart-count">2</span>)</a>
+        <button class="burger" id="burger-btn" aria-label="Меню">☰</button>
+      </div>
+    </div>
+    <nav class="nav" id="main-nav">
+      <div class="container nav-list">
+        <a href="index.html">Головна</a>
+        <a href="catalog.html">Каталог</a>
+        <a href="index.html#promo">Акції</a>
+        <a href="delivery.html">Доставка і оплата</a>
+        <a href="contacts.html">Контакти</a>
+      </div>
+    </nav>
+  </header>
+  <main class="container">
+    <div class="breadcrumbs"><a href="index.html">Головна</a> / Особистий кабінет</div>
+    <h1 class="page-title">Особистий кабінет</h1>
+    <div class="catalog-layout">
+      <aside class="sidebar card">
+        <h3>Меню</h3>
+        <ul class="account-menu">
+          <li class="active">Історія замовлень</li>
+          <li>Особисті дані</li>
+          <li>Обрані товари</li>
+        </ul>
+      </aside>
+      <section class="card">
+        <h3>Останні замовлення</h3>
+        <table class="specs-table">
+          <tr><th>№</th><th>Дата</th><th>Сума</th><th>Статус</th></tr>
+          <tr><td>#1048</td><td>05.12.2026</td><td>1 850 грн</td><td><span class="in-stock">Виконано</span></td></tr>
+          <tr><td>#1052</td><td>08.12.2026</td><td>710 грн</td><td><span class="status-wait">В обробці</span></td></tr>
+        </table>
+      </section>
+    </div>
+  </main>
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div><strong>Контакти</strong><p>+38 (097) 123-45-67</p><p>info@monolit-bud.ua</p></div>
+      <div><strong>Графік роботи</strong><p>Пн–Пт: 08:00–18:00</p><p>Сб–Нд: 09:00–16:00</p></div>
+      <div><strong>Соцмережі</strong><p>Instagram / Facebook</p><p>© 2026 Моноліт</p></div>
+    </div>
+  </footer>
+  <script src="js/main.js"></script>
+</body>
+</html>
