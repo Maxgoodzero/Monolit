@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Головна — Моноліт</title>
+  <link rel="icon" href="favicon.ico" type="image/x-icon">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Montserrat:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="topbar">
+    <div class="container topbar-inner">
+      <span>🚚 Безкоштовна доставка при замовленні від 3 000 грн • Промокод <strong>MONOLIT10</strong> (-10%)</span>
+      <span>📞 +38 (097) 123-45-67</span>
+    </div>
+  </div>
+  <header class="header">
+    <div class="container header-top">
+      <a href="index.html" class="logo">
+        <img src="images/logo.svg" alt="Моноліт" width="34" height="34">
+        <span>Моноліт</span>
+      </a>
+      <div class="search-wrap">
+        <form class="search-form" action="catalog.html" autocomplete="off">
+          <input type="search" name="q" id="live-search" placeholder="Пошук товарів (цемент, шуруповерт, фарба)...">
+          <button type="submit">Знайти</button>
+        </form>
+        <div class="search-results" id="search-results"></div>
+      </div>
+      <div class="header-actions">
+        <button class="icon-btn" id="theme-toggle" title="Змінити тему">🌙</button>
+        <button class="icon-btn" id="open-compare" title="Порівняння">⚖️ <span class="mini-badge" id="compare-count">0</span></button>
+        <a href="account.html#wishlist" class="icon-btn" title="Обране">❤️ <span class="mini-badge" id="wish-count">0</span></a>
+        <a href="account.html" class="btn-outline hide-sm">Кабінет</a>
+        <a href="cart.html" class="btn-accent">Кошик (<span id="cart-count">0</span>)</a>
+        <button class="burger" id="burger-btn" aria-label="Меню">☰</button>
+      </div>
+    </div>
+    <nav class="nav" id="main-nav">
+      <div class="container nav-list">
+        <a href="index.html" class="active">Головна</a>
+        <a href="catalog.html">Каталог (12)</a>
+        <a href="calculator.html">🧮 Калькулятор витрат</a>
+        <a href="catalog.html?sale=1">🔥 Акції</a>
+        <a href="delivery.html">Доставка і оплата</a>
+        <a href="contacts.html">Контакти</a>
+      </div>
+    </nav>
+  </header>
+  <main class="container">
+    <section class="hero" id="promo">
+      <div class="hero-content">
+        <span class="badge">Акція місяця • Промокод MONOLIT10</span>
+        <h1>Знижки до -17% на будматеріали та інструмент</h1>
+        <p>Понад 12 категорій сертифікованих товарів, онлайн-калькулятор витрат і доставка на об’єкт в день замовлення.</p>
+        <div class="hero-btns">
+          <a href="catalog.html" class="btn-accent">Перейти в каталог</a>
+          <a href="calculator.html" class="btn-glass">🧮 Розрахувати витрати</a>
+        </div>
+      </div>
+    </section>
+    <section class="benefits-grid">
+      <div class="benefit-card"><strong>🚚 Доставка в день замовлення</strong><span>Власний вантажний транспорт</span></div>
+      <div class="benefit-card"><strong>🧮 Онлайн-калькулятор</strong><span>Точний розрахунок матеріалів</span></div>
+      <div class="benefit-card"><strong>🏗️ Гуртові ціни</strong><span>Спецумови для бригад і виконробів</span></div>
+      <div class="benefit-card"><strong>🛡️ Гарантія якості</strong><span>Сертифікати на кожну партію</span></div>
+    </section>
+    <section class="section">
+      <div class="sec-head">
+        <h2>Популярні категорії</h2>
+        <a href="catalog.html" class="link-accent">Усі товари →</a>
+      </div>
+      <div class="grid-5">
+        <a href="catalog.html?cat=mix" class="cat-card"><img src="https://images.pexels.com/photos/29817952/pexels-photo-29817952.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Суміші"><span>Будівельні суміші</span></a>
+        <a href="catalog.html?cat=tools" class="cat-card"><img src="https://images.pexels.com/photos/3877525/pexels-photo-3877525.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Інструменти"><span>Електроінструмент</span></a>
+        <a href="catalog.html?cat=paint" class="cat-card"><img src="https://images.pexels.com/photos/2293819/pexels-photo-2293819.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Фарби"><span>Фарби та оздоблення</span></a>
+        <a href="catalog.html?cat=fast" class="cat-card"><img src="https://images.pexels.com/photos/3926797/pexels-photo-3926797.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Кріплення"><span>Кріплення</span></a>
+        <a href="catalog.html?cat=insulation" class="cat-card"><img src="https://images.pexels.com/photos/38561968/pexels-photo-38561968.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Утеплення"><span>Утеплення та ГКЛ</span></a>
+      </div>
+    </section>
+    <section class="section">
+      <div class="sec-head">
+        <h2>Хіти продажів та акції</h2>
+        <a href="catalog.html?sale=1" class="link-accent">Дивитись акції →</a>
+      </div>
+      <div class="grid-4" id="home-hits"></div>
+    </section>
+    <section class="calc-banner card">
+      <div>
+        <h2>Не знаєте, скільки мішків або літрів купити?</h2>
+        <p class="muted">Скористайтеся нашим калькулятором — вкажіть площу приміщення, а система розрахує точну кількість із запасом 10% та додасть у кошик.</p>
+      </div>
+      <a href="calculator.html" class="btn-accent">Відкрити калькулятор</a>
+    </section>
+  </main>
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div>
+        <strong>Магазин «Моноліт»</strong>
+        <p>Сертифіковані будматеріали для ремонту та будівництва з доставкою на об’єкт.</p>
+      </div>
+      <div>
+        <strong>Навігація</strong>
+        <p><a href="catalog.html">Каталог товарів</a> • <a href="calculator.html">Калькулятор</a></p>
+        <p><a href="delivery.html">Доставка і оплата</a> • <a href="contacts.html">Контакти</a></p>
+      </div>
+      <div>
+        <strong>Контакти</strong>
+        <p>+38 (097) 123-45-67 • info@monolit-bud.ua</p>
+        <p>Пн–Пт: 08:00–18:00 • © 2026 Моноліт</p>
+      </div>
+    </div>
+  </footer>
+  <div class="modal-backdrop" id="compare-modal">
+    <div class="modal card">
+      <div class="modal-head">
+        <h3>Порівняння товарів</h3>
+        <button class="icon-btn" id="close-compare">✕</button>
+      </div>
+      <div id="compare-body"></div>
+    </div>
+  </div>
+  <div class="modal-backdrop" id="quick-modal">
+    <div class="modal card" style="max-width:420px">
+      <div class="modal-head">
+        <h3>Швидке замовлення</h3>
+        <button class="icon-btn" id="close-quick">✕</button>
+      </div>
+      <p class="muted" id="quick-product-name" style="margin-bottom:12px"></p>
+      <form id="quick-form" class="form-stack">
+        <input type="text" required placeholder="Ваше ім’я">
+        <input type="tel" required placeholder="Телефон (+380...)">
+        <button type="submit" class="btn-accent">Передзвоніть мені</button>
+      </form>
+    </div>
+  </div>
+  <button class="back-top" id="back-top" title="Вгору">↑</button>
+  <div class="toast-container" id="toast-container"></div>
+  <script src="js/products.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
